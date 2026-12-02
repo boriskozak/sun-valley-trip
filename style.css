@@ -49,8 +49,12 @@ img{display:block;max-width:100%;height:auto}
 }
 .nav-links a:hover{color:var(--ink)}
 .nav-meta{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
-@media(max-width:900px){.nav-links{display:none}}
-@media(max-width:560px){.nav-meta{display:none}}
+@media(max-width:900px){
+  .nav-meta{display:none}
+  .nav-links{overflow-x:auto;scrollbar-width:none;min-width:0}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{white-space:nowrap}
+}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
